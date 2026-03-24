@@ -1,0 +1,12 @@
+{
+    "coffeeMenu": [
+        {"name": "Espresso", "size": "Regular","priceHot": 180, "PriceCold": 200},
+        {"name": "Double", "size": "Regular","priceHot": 200, "PriceCold": 200},
+        {"name": "Cappucino", "size": "Regular","priceHot": 220, "PriceCold": 240},
+        {"name": "Cafe Latte", "size": "Regular","priceHot": 220, "PriceCold": 240},
+        {"name": "Americano", "size": "Regular","priceHot": 180, "PriceCold": 200},
+        {"name": "Cafe Mocha", "size": "Regular","priceHot": 220, "PriceCold": 240},
+        {"name": "Machiato", "size": "Regular","priceHot": 220, "PriceCold": 240},
+        {"name": "Chocolate", "size": "Regular","priceHot": 230, "PriceCold": 250}
+    ]
+}

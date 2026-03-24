@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>SHYNA'S COFFEE DAILY</h2>
+    <h3>AVAILABLE</h3>
+
+    <table id="coffeeTable">
+        <tr>
+            <th>Coffee</th>
+            <th>Size</th>
+            <th>Price (Hot)</th>
+            <th>Price (Cold)</th>
+        </tr>
+    </table>
+
+    <script>
+    fetch("coffee.json")
+        .then(response => response.json())
+        .then(data => {
+            const table = document.getElementById("coffeeTable");
+
+            data.coffeeTble.forEach(item => {
+                const row = table.insertRow();
+
+                row.insertCell().textContent = item.name;
+                row.insertCell().textContent = item.size;
+                row.insertCell().textContent = item["price (Hot)"];
+                row.insertCell().textContent = item["price (Cold)"];
+            });
+        })
+        .catch(error => console.error("Error loading coffee menu:", error));
+    </script>
+
+</body>
+</html>

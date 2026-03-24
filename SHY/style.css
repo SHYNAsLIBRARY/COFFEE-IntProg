@@ -1,0 +1,35 @@
+body {
+   font-family: Arial, sans-serif;
+   background-color: #a4afa7;
+   text-align: center;
+   margin: 0;
+   padding: 20px;
+}
+
+h2{
+   color: #44624a;
+   font-family: 'Georgia', serif;
+}
+h3 {
+   color: 	#f1ebe1;
+    font-family: 'Georgia', serif;
+}
+
+
+table {
+   margin: 20px auto;
+   border-collapse: collapse;
+   width: 60%;
+   background: #e1e4e1;
+   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+th, td {
+   border: 1px solid #c0cfb2;
+   padding: 10px;
+   text-align: center;
+}
+
+th {
+   background-color: #a0c29a;
+}
